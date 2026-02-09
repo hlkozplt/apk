@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165531624154",
+    "project_id": "besin-takip",
+    "storage_bucket": "besin-takip.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165531624154:android:1e322066d7bded5df73be3",
+        "android_client_info": {
+          "package_name": "com.example.besin_takip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTPbfMBoSEOllYflNE6HmQRL5zfCRnpDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
