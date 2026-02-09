@@ -1,0 +1,99 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Android
+# Feel free to shrink this list to only a single line if you don't use Android Studio.
+# If you use VS Code, you can probably remove everything from this section.
+# We recommend keeping this list in case you eventually install Android Studio.
+# See https://github.com/flutter/flutter/pull/46475 for details.
+android/app/src/main/assets/flutter_assets/
+android/key.properties
+android/local.properties
+/android/app/build/
+/android/build/
+/android/.gradle/
+/android/.idea/
+/android/captures/
+.gradle/
+*.keystore
+
+# iOS
+# Feel free to shrink this list to only a single line if you don't use XCode.
+# If you use VS Code, you can probably remove everything from this section.
+# We recommend keeping this list in case you eventually install XCode.
+# See https://github.com/flutter/flutter/pull/46475 for details.
+/ios/Pods/
+/ios/DerivedData/
+/ios/Flutter/App.framework
+/ios/Flutter/Debug.xcconfig
+/ios/Flutter/Release.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Runner/Assets.xcassets/
+/ios/Runner.xcodeproj/project.xcworkspace/
+/ios/Runner.xcodeproj/xcuserdata/
+/ios/.symlinks/
+*.lock
+/ios/Flutter/Generated.xcconfig
+/ios/Runner/GeneratedPluginRegistrant.h
+/ios/Runner/GeneratedPluginRegistrant.m
+# CocoaPods
+/ios/Pods/
+/ios/Podfile.lock
+/ios/ServiceDefinitions.json
+
+# Builds
+/build/
+
+# Web
+/web/
+!/web/index.html
+!/web/favicon.png
+!/web/icons/
+!/web/manifest.json
+
+# Linux
+/linux/flutter/ephemeral
+/linux/CMakeLists.txt.user
+/linux/build/
+
+# macOS
+/macos/Flutter/ephemeral
+/macos/Podfile.lock
+/macos/Pods/
+/macos/Runner.xcworkspace/
+/macos/Flutter/Generated.xcconfig
+/macos/Flutter/Debug.xcconfig
+/macos/Flutter/Release.xcconfig
+
+# Windows
+/windows/flutter/ephemeral
+/windows/CMakeLists.txt.user
+/windows/build/
+/windows/runner/Debug/
+/windows/runner/Release/
+/windows/runner/Profile/
+.vs/
